@@ -1,4 +1,4 @@
-# Weekly Report for Remote Internship - Week 1
+# Weekly Report for Remote Internship - Week 2
 **Student Name**: Gaurav Agarwal
 
 **Mentor Name** : Miss Sadhana, Mr. Aditya
