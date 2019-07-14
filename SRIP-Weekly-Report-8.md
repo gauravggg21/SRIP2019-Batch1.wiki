@@ -1,7 +1,7 @@
 # Weekly Report for Remote Internship - Week 8
 **Student Name**: Gaurav Agarwal
 
-**Mentor Name** : Miss Balamma, Mr. Aditya
+**Mentor Name** : Miss Balamma, Mr. Paryul
 
 **Week of Internship** : 8
 
