@@ -11,6 +11,6 @@
 
 **Targets Achieved** : Completed the basic project needed.
 
-**Future work** : Adding additional features that I think would be benefitial.
+**Future work** : Adding additional features that I think would be beneficial.
 
 **Technical Learnings** : Javascript.
